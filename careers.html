@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | Elite Recovery Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="brand" href="index.html" aria-label="Elite Recovery Solutions home">
+                <img src="assets/ers-logo.svg" alt="Elite Recovery Solutions logo" class="logo-mark">
+                <span class="logo-text">Elite Recovery Solutions</span>
+            </a>
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+                Menu
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="careers-header">
+            <h2>Join Our Elite Team</h2>
+            <p>We are looking for dedicated professionals to grow with our expanding call center operations.</p>
+        </section>
+
+        <section class="job-controls" aria-label="Job search and filters">
+            <input id="job-search" type="search" placeholder="Search jobs by title">
+            <div class="filter-group">
+                <button class="filter-btn active" data-filter="all" type="button">All</button>
+                <button class="filter-btn" data-filter="full-time" type="button">Full-Time</button>
+                <button class="filter-btn" data-filter="part-time" type="button">Part-Time</button>
+            </div>
+        </section>
+
+        <section class="job-listings">
+            <div class="job-card" data-type="full-time" data-title="Customer Recovery Specialist">
+                <h3>Customer Recovery Specialist</h3>
+                <p><strong>Type:</strong> Full-Time</p>
+                <p>Handle outbound and inbound calls to assist clients with account recovery, billing inquiries, and dispute resolution.</p>
+                <button class="apply-btn" data-role="Customer Recovery Specialist">Apply Now</button>
+            </div>
+
+            <div class="job-card" data-type="full-time" data-title="Quality Assurance Analyst">
+                <h3>Quality Assurance Analyst</h3>
+                <p><strong>Type:</strong> Full-Time</p>
+                <p>Monitor agent call quality, provide constructive feedback, and ensure strict compliance with industry standards.</p>
+                <button class="apply-btn" data-role="Quality Assurance Analyst">Apply Now</button>
+            </div>
+            
+            <div class="job-card" data-type="part-time" data-title="IT Support Specialist">
+                <h3>IT Support Specialist</h3>
+                <p><strong>Type:</strong> Part-Time</p>
+                <p>Maintain network stability, troubleshoot workstation issues, and ensure zero downtime on the production floor.</p>
+                <button class="apply-btn" data-role="IT Support Specialist">Apply Now</button>
+            </div>
+        </section>
+        <p id="job-empty-state" class="job-empty-state" hidden>No roles match your search right now.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Elite Recovery Solutions. All rights reserved.</p>
+    </footer>
+
+    <script src="scripts.js" defer></script>
+</body>
+</html>
